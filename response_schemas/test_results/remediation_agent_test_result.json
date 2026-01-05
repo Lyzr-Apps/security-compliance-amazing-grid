@@ -1,0 +1,182 @@
+{
+  "agent_name": "Remediation Agent",
+  "agent_id": "695c2f1a457887dd859fb7f2",
+  "test_message": "For the following identified gaps - missing disaster recovery plan (Critical), no formal change management process (High), and lack of vendor risk assessments (High) - generate specific remediation recommendations with implementation timelines, resource requirements, and success criteria.",
+  "expected_purpose": "recommendation",
+  "timestamp": "2026-01-05T21:42:48.141846",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "remediations_list": [
+        {
+          "remediation_id": "R1",
+          "gap_id": "G1",
+          "action_item": "Develop and implement a comprehensive Disaster Recovery Plan (DRP), including documented roles, recovery objectives, procedures, and regular testing schedule.",
+          "timeline": "Medium",
+          "priority": "Critical",
+          "estimated_effort": 80,
+          "required_skills": [
+            "Business Continuity Planning",
+            "IT Infrastructure",
+            "Risk Management",
+            "Technical Writing"
+          ],
+          "tools_needed": [
+            "DRP Templates",
+            "Business Continuity Management Software",
+            "Collaboration Tools"
+          ],
+          "success_criteria": [
+            "Disaster Recovery Plan is documented, approved, and distributed",
+            "Roles and responsibilities assigned",
+            "Plan includes RTO/RPO",
+            "At least one tabletop DRP test completed"
+          ],
+          "risk_reduction_percentage": 40
+        },
+        {
+          "remediation_id": "R2",
+          "gap_id": "G2",
+          "action_item": "Establish and formally document a Change Management process, including change request, approval, testing, and rollback procedures.",
+          "timeline": "Short",
+          "priority": "High",
+          "estimated_effort": 32,
+          "required_skills": [
+            "IT Operations",
+            "Process Design",
+            "Policy Writing"
+          ],
+          "tools_needed": [
+            "Change Management Templates",
+            "Ticketing System/ITSM Tool"
+          ],
+          "success_criteria": [
+            "Change management policy approved and published",
+            "Change request form and workflow established",
+            "Change log operational and in use",
+            "Role assignments for change approvals"
+          ],
+          "risk_reduction_percentage": 25
+        },
+        {
+          "remediation_id": "R3",
+          "gap_id": "G3",
+          "action_item": "Implement a vendor risk assessment process, including initial and periodic due diligence, risk scoring, and documentation for all third-party vendors.",
+          "timeline": "Short",
+          "priority": "High",
+          "estimated_effort": 40,
+          "required_skills": [
+            "Vendor Management",
+            "Risk Assessment",
+            "Procurement",
+            "Compliance"
+          ],
+          "tools_needed": [
+            "Vendor Risk Assessment Templates",
+            "Assessment Questionnaires",
+            "Vendor Management Platform"
+          ],
+          "success_criteria": [
+            "Vendor risk assessment policy approved and operational",
+            "All active vendors assessed and documented",
+            "Ongoing schedule for periodic reviews established"
+          ],
+          "risk_reduction_percentage": 30
+        }
+      ],
+      "roadmap_phases": [
+        {
+          "phase_name": "Phase 1: Foundational Risk Controls",
+          "timeline": "1-2 weeks",
+          "remediations": [
+            "R2",
+            "R3"
+          ],
+          "estimated_completion_date": "2024-07-14",
+          "phase_priority": 1
+        },
+        {
+          "phase_name": "Phase 2: Business Resilience",
+          "timeline": "1-2 months",
+          "remediations": [
+            "R1"
+          ],
+          "estimated_completion_date": "2024-08-30",
+          "phase_priority": 2
+        }
+      ],
+      "resource_guide": {
+        "total_estimated_hours": 152,
+        "required_roles": [
+          {
+            "role": "Business Continuity Planner",
+            "hours_needed": 50,
+            "skills": [
+              "Business Continuity Planning",
+              "Technical Writing"
+            ]
+          },
+          {
+            "role": "IT Operations Specialist",
+            "hours_needed": 40,
+            "skills": [
+              "IT Infrastructure",
+              "Process Design"
+            ]
+          },
+          {
+            "role": "Risk Manager",
+            "hours_needed": 32,
+            "skills": [
+              "Risk Assessment",
+              "Vendor Management",
+              "Compliance"
+            ]
+          },
+          {
+            "role": "Policy Writer/Analyst",
+            "hours_needed": 30,
+            "skills": [
+              "Policy Writing",
+              "Documentation"
+            ]
+          }
+        ],
+        "external_tools_required": [
+          "Business Continuity Management Software",
+          "Ticketing System/ITSM Tool",
+          "Vendor Management Platform"
+        ],
+        "budget_estimate": "$18,000 - $25,000 (primarily in hours and licensing for required tools/software)"
+      },
+      "risk_reduction": [
+        {
+          "remediation_id": "R1",
+          "current_risk_level": "Critical",
+          "post_remediation_risk_level": "Medium",
+          "risk_reduction_percentage": 40
+        },
+        {
+          "remediation_id": "R2",
+          "current_risk_level": "High",
+          "post_remediation_risk_level": "Low",
+          "risk_reduction_percentage": 25
+        },
+        {
+          "remediation_id": "R3",
+          "current_risk_level": "High",
+          "post_remediation_risk_level": "Low",
+          "risk_reduction_percentage": 30
+        }
+      ],
+      "summary": "Three prioritized remediations are recommended: developing a Disaster Recovery Plan (highest risk reduction, but medium-term implementation), formalizing Change Management, and introducing Vendor Risk Assessments (both short-term, rapid impact). Phase 1 addresses the urgent formal control gaps to deliver quick risk reduction, while Phase 2 focuses on business resilience. Resource allocation reflects specialized skills and a practical budget estimate."
+    },
+    "metadata": {
+      "agent_name": "Remediation Agent",
+      "timestamp": "2024-07-03T21:24:17Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"remediations_list\": [\n      {\n        \"remediation_id\": \"R1\",\n        \"gap_id\": \"G1\",\n        \"action_item\": \"Develop and implement a comprehensive Disaster Recovery Plan (DRP), including documented roles, recovery objectives, procedures, and regular testing schedule.\",\n        \"timeline\": \"Medium\",\n        \"priority\": \"Critical\",\n        \"estimated_effort\": 80,\n        \"required_skills\": [\"Business Continuity Planning\", \"IT Infrastructure\", \"Risk Management\", \"Technical Writing\"],\n        \"tools_needed\": [\"DRP Templates\", \"Business Continuity Management Software\", \"Collaboration Tools\"],\n        \"success_criteria\": [\n          \"Disaster Recovery Plan is documented, approved, and distributed\",\n          \"Roles and responsibilities assigned\",\n          \"Plan includes RTO/RPO\",\n          \"At least one tabletop DRP test completed\"\n        ],\n        \"risk_reduction_percentage\": 40\n      },\n      {\n        \"remediation_id\": \"R2\",\n        \"gap_id\": \"G2\",\n        \"action_item\": \"Establish and formally document a Change Management process, including change request, approval, testing, and rollback procedures.\",\n        \"timeline\": \"Short\",\n        \"priority\": \"High\",\n        \"estimated_effort\": 32,\n        \"required_skills\": [\"IT Operations\", \"Process Design\", \"Policy Writing\"],\n        \"tools_needed\": [\"Change Management Templates\", \"Ticketing System/ITSM Tool\"],\n        \"success_criteria\": [\n          \"Change management policy approved and published\",\n          \"Change request form and workflow established\",\n          \"Change log operational and in use\",\n          \"Role assignments for change approvals\"\n        ],\n        \"risk_reduction_percentage\": 25\n      },\n      {\n        \"remediation_id\": \"R3\",\n        \"gap_id\": \"G3\",\n        \"action_item\": \"Implement a vendor risk assessment process, including initial and periodic due diligence, risk scoring, and documentation for all third-party vendors.\",\n        \"timeline\": \"Short\",\n        \"priority\": \"High\",\n        \"estimated_effort\": 40,\n        \"required_skills\": [\"Vendor Management\", \"Risk Assessment\", \"Procurement\", \"Compliance\"],\n        \"tools_needed\": [\"Vendor Risk Assessment Templates\", \"Assessment Questionnaires\", \"Vendor Management Platform\"],\n        \"success_criteria\": [\n          \"Vendor risk assessment policy approved and operational\",\n          \"All active vendors assessed and documented\",\n          \"Ongoing schedule for periodic reviews established\"\n        ],\n        \"risk_reduction_percentage\": 30\n      }\n    ],\n    \"roadmap_phases\": [\n      {\n        \"phase_name\": \"Phase 1: Foundational Risk Controls\",\n        \"timeline\": \"1-2 weeks\",\n        \"remediations\": [\"R2\", \"R3\"],\n        \"estimated_completion_date\": \"2024-07-14\",\n        \"phase_priority\": 1\n      },\n      {\n        \"phase_name\": \"Phase 2: Business Resilience\",\n        \"timeline\": \"1-2 months\",\n        \"remediations\": [\"R1\"],\n        \"estimated_completion_date\": \"2024-08-30\",\n        \"phase_priority\": 2\n      }\n    ],\n    \"resource_guide\": {\n      \"total_estimated_hours\": 152,\n      \"required_roles\": [\n        {\n          \"role\": \"Business Continuity Planner\",\n          \"hours_needed\": 50,\n          \"skills\": [\"Business Continuity Planning\", \"Technical Writing\"]\n        },\n        {\n          \"role\": \"IT Operations Specialist\",\n          \"hours_needed\": 40,\n          \"skills\": [\"IT Infrastructure\", \"Process Design\"]\n        },\n        {\n          \"role\": \"Risk Manager\",\n          \"hours_needed\": 32,\n          \"skills\": [\"Risk Assessment\", \"Vendor Management\", \"Compliance\"]\n        },\n        {\n          \"role\": \"Policy Writer/Analyst\",\n          \"hours_needed\": 30,\n          \"skills\": [\"Policy Writing\", \"Documentation\"]\n        }\n      ],\n      \"external_tools_required\": [\n        \"Business Continuity Management Software\",\n        \"Ticketing System/ITSM Tool\",\n        \"Vendor Management Platform\"\n      ],\n      \"budget_estimate\": \"$18,000 - $25,000 (primarily in hours and licensing for required tools/software)\"\n    },\n    \"risk_reduction\": [\n      {\n        \"remediation_id\": \"R1\",\n        \"current_risk_level\": \"Critical\",\n        \"post_remediation_risk_level\": \"Medium\",\n        \"risk_reduction_percentage\": 40\n      },\n      {\n        \"remediation_id\": \"R2\",\n        \"current_risk_level\": \"High\",\n        \"post_remediation_risk_level\": \"Low\",\n        \"risk_reduction_percentage\": 25\n      },\n      {\n        \"remediation_id\": \"R3\",\n        \"current_risk_level\": \"High\",\n        \"post_remediation_risk_level\": \"Low\",\n        \"risk_reduction_percentage\": 30\n      }\n    ],\n    \"summary\": \"Three prioritized remediations are recommended: developing a Disaster Recovery Plan (highest risk reduction, but medium-term implementation), formalizing Change Management, and introducing Vendor Risk Assessments (both short-term, rapid impact). Phase 1 addresses the urgent formal control gaps to deliver quick risk reduction, while Phase 2 focuses on business resilience. Resource allocation reflects specialized skills and a practical budget estimate.\"\n  },\n  \"metadata\": {\n    \"agent_name\": \"Remediation Agent\",\n    \"timestamp\": \"2024-07-03T21:24:17Z\"\n  }\n}"
+}

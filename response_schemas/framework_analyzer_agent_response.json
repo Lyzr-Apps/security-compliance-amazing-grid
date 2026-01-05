@@ -1,0 +1,387 @@
+{
+  "agent_name": "Framework Analyzer Agent",
+  "agent_id": "695c2f0c457887dd859fb7f1",
+  "agent_purpose": "analyzer",
+  "description": "Analyzes security documentation and maps controls against selected compliance framework (SOC2, ISO27001, GDPR, HIPAA) to identify coverage and control mappings",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "framework_name": "string",
+      "total_controls": "number",
+      "addressed_controls": [
+        {
+          "control_id": "string",
+          "control_name": "string",
+          "evidence": "string"
+        }
+      ],
+      "coverage_percentage": "number",
+      "control_mapping": [
+        {
+          "category": "string",
+          "framework_requirement": "string",
+          "documentation_evidence": "string",
+          "status": "string"
+        }
+      ],
+      "missing_controls": [
+        {
+          "control_id": "string",
+          "control_name": "string",
+          "category": "string"
+        }
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "framework_name": "ISO27001",
+      "total_controls": 93,
+      "addressed_controls": [
+        {
+          "control_id": "A.9",
+          "control_name": "Access Control",
+          "evidence": "Access control policy documentation"
+        },
+        {
+          "control_id": "A.10",
+          "control_name": "Cryptography",
+          "evidence": "Encryption standards policy"
+        },
+        {
+          "control_id": "A.16",
+          "control_name": "Information Security Incident Management",
+          "evidence": "Incident response procedures documentation"
+        },
+        {
+          "control_id": "A.18.2.1",
+          "control_name": "Independent Review of Information Security",
+          "evidence": "Regular security audit records"
+        }
+      ],
+      "coverage_percentage": 4.3,
+      "control_mapping": [
+        {
+          "category": "Access Control",
+          "framework_requirement": "A.9 - Access control policy and procedures are established, documented, and reviewed based on business and information security requirements.",
+          "documentation_evidence": "Access control policy documentation",
+          "status": "addressed"
+        },
+        {
+          "category": "Cryptography",
+          "framework_requirement": "A.10 - A policy on the use of cryptographic controls for protection of information is established and documented.",
+          "documentation_evidence": "Encryption standards policy",
+          "status": "addressed"
+        },
+        {
+          "category": "Incident Management",
+          "framework_requirement": "A.16 - Management of information security incidents and improvements are established and documented.",
+          "documentation_evidence": "Incident response procedures documentation",
+          "status": "addressed"
+        },
+        {
+          "category": "Compliance",
+          "framework_requirement": "A.18.2.1 - Independent reviews of information security are performed at planned intervals.",
+          "documentation_evidence": "Regular security audit records",
+          "status": "addressed"
+        },
+        {
+          "category": "Information Security Policies",
+          "framework_requirement": "A.5 - Management direction for information security via policies.",
+          "documentation_evidence": "",
+          "status": "missing"
+        },
+        {
+          "category": "Organization of Information Security",
+          "framework_requirement": "A.6 - Internal organization for information security roles and responsibilities.",
+          "documentation_evidence": "",
+          "status": "missing"
+        },
+        {
+          "category": "Human Resource Security",
+          "framework_requirement": "A.7 - HR practices for information security before, during, and after employment.",
+          "documentation_evidence": "",
+          "status": "missing"
+        },
+        {
+          "category": "Asset Management",
+          "framework_requirement": "A.8 - Responsibility for assets and acceptable use.",
+          "documentation_evidence": "",
+          "status": "missing"
+        },
+        {
+          "category": "Physical and Environmental Security",
+          "framework_requirement": "A.11 - Secure areas and equipment security.",
+          "documentation_evidence": "",
+          "status": "missing"
+        },
+        {
+          "category": "Operations Security",
+          "framework_requirement": "A.12 - Correct and secure operations of IT assets.",
+          "documentation_evidence": "",
+          "status": "missing"
+        },
+        {
+          "category": "Communications Security",
+          "framework_requirement": "A.13 - Security of network services and transfers.",
+          "documentation_evidence": "",
+          "status": "missing"
+        },
+        {
+          "category": "System Acquisition, Development, and Maintenance",
+          "framework_requirement": "A.14 - Consideration of information security in new systems.",
+          "documentation_evidence": "",
+          "status": "missing"
+        },
+        {
+          "category": "Supplier Relationships",
+          "framework_requirement": "A.15 - Supplier and third-party service security controls.",
+          "documentation_evidence": "",
+          "status": "missing"
+        },
+        {
+          "category": "Compliance",
+          "framework_requirement": "A.18.1 - Identification of applicable legislation and contractual requirements.",
+          "documentation_evidence": "",
+          "status": "missing"
+        }
+      ],
+      "missing_controls": [
+        {
+          "control_id": "A.5",
+          "control_name": "Information Security Policies",
+          "category": "Information Security Policies"
+        },
+        {
+          "control_id": "A.6",
+          "control_name": "Organization of Information Security",
+          "category": "Organization of Information Security"
+        },
+        {
+          "control_id": "A.7",
+          "control_name": "Human Resource Security",
+          "category": "Human Resource Security"
+        },
+        {
+          "control_id": "A.8",
+          "control_name": "Asset Management",
+          "category": "Asset Management"
+        },
+        {
+          "control_id": "A.11",
+          "control_name": "Physical and Environmental Security",
+          "category": "Physical and Environmental Security"
+        },
+        {
+          "control_id": "A.12",
+          "control_name": "Operations Security",
+          "category": "Operations Security"
+        },
+        {
+          "control_id": "A.13",
+          "control_name": "Communications Security",
+          "category": "Communications Security"
+        },
+        {
+          "control_id": "A.14",
+          "control_name": "System Acquisition, Development, and Maintenance",
+          "category": "System Acquisition, Development, and Maintenance"
+        },
+        {
+          "control_id": "A.15",
+          "control_name": "Supplier Relationships",
+          "category": "Supplier Relationships"
+        },
+        {
+          "control_id": "A.18.1",
+          "control_name": "Compliance with Legal and Contractual Requirements",
+          "category": "Compliance"
+        }
+      ]
+    },
+    "metadata": {
+      "agent_name": "Framework Analyzer Agent",
+      "timestamp": "2024-06-14T16:50:00Z"
+    }
+  },
+  "is_actual_tested": true,
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "framework_name": "ISO27001",
+      "total_controls": 93,
+      "addressed_controls": [
+        {
+          "control_id": "A.9",
+          "control_name": "Access Control",
+          "evidence": "Access control policy documentation"
+        },
+        {
+          "control_id": "A.10",
+          "control_name": "Cryptography",
+          "evidence": "Encryption standards policy"
+        },
+        {
+          "control_id": "A.16",
+          "control_name": "Information Security Incident Management",
+          "evidence": "Incident response procedures documentation"
+        },
+        {
+          "control_id": "A.18.2.1",
+          "control_name": "Independent Review of Information Security",
+          "evidence": "Regular security audit records"
+        }
+      ],
+      "coverage_percentage": 4.3,
+      "control_mapping": [
+        {
+          "category": "Access Control",
+          "framework_requirement": "A.9 - Access control policy and procedures are established, documented, and reviewed based on business and information security requirements.",
+          "documentation_evidence": "Access control policy documentation",
+          "status": "addressed"
+        },
+        {
+          "category": "Cryptography",
+          "framework_requirement": "A.10 - A policy on the use of cryptographic controls for protection of information is established and documented.",
+          "documentation_evidence": "Encryption standards policy",
+          "status": "addressed"
+        },
+        {
+          "category": "Incident Management",
+          "framework_requirement": "A.16 - Management of information security incidents and improvements are established and documented.",
+          "documentation_evidence": "Incident response procedures documentation",
+          "status": "addressed"
+        },
+        {
+          "category": "Compliance",
+          "framework_requirement": "A.18.2.1 - Independent reviews of information security are performed at planned intervals.",
+          "documentation_evidence": "Regular security audit records",
+          "status": "addressed"
+        },
+        {
+          "category": "Information Security Policies",
+          "framework_requirement": "A.5 - Management direction for information security via policies.",
+          "documentation_evidence": "",
+          "status": "missing"
+        },
+        {
+          "category": "Organization of Information Security",
+          "framework_requirement": "A.6 - Internal organization for information security roles and responsibilities.",
+          "documentation_evidence": "",
+          "status": "missing"
+        },
+        {
+          "category": "Human Resource Security",
+          "framework_requirement": "A.7 - HR practices for information security before, during, and after employment.",
+          "documentation_evidence": "",
+          "status": "missing"
+        },
+        {
+          "category": "Asset Management",
+          "framework_requirement": "A.8 - Responsibility for assets and acceptable use.",
+          "documentation_evidence": "",
+          "status": "missing"
+        },
+        {
+          "category": "Physical and Environmental Security",
+          "framework_requirement": "A.11 - Secure areas and equipment security.",
+          "documentation_evidence": "",
+          "status": "missing"
+        },
+        {
+          "category": "Operations Security",
+          "framework_requirement": "A.12 - Correct and secure operations of IT assets.",
+          "documentation_evidence": "",
+          "status": "missing"
+        },
+        {
+          "category": "Communications Security",
+          "framework_requirement": "A.13 - Security of network services and transfers.",
+          "documentation_evidence": "",
+          "status": "missing"
+        },
+        {
+          "category": "System Acquisition, Development, and Maintenance",
+          "framework_requirement": "A.14 - Consideration of information security in new systems.",
+          "documentation_evidence": "",
+          "status": "missing"
+        },
+        {
+          "category": "Supplier Relationships",
+          "framework_requirement": "A.15 - Supplier and third-party service security controls.",
+          "documentation_evidence": "",
+          "status": "missing"
+        },
+        {
+          "category": "Compliance",
+          "framework_requirement": "A.18.1 - Identification of applicable legislation and contractual requirements.",
+          "documentation_evidence": "",
+          "status": "missing"
+        }
+      ],
+      "missing_controls": [
+        {
+          "control_id": "A.5",
+          "control_name": "Information Security Policies",
+          "category": "Information Security Policies"
+        },
+        {
+          "control_id": "A.6",
+          "control_name": "Organization of Information Security",
+          "category": "Organization of Information Security"
+        },
+        {
+          "control_id": "A.7",
+          "control_name": "Human Resource Security",
+          "category": "Human Resource Security"
+        },
+        {
+          "control_id": "A.8",
+          "control_name": "Asset Management",
+          "category": "Asset Management"
+        },
+        {
+          "control_id": "A.11",
+          "control_name": "Physical and Environmental Security",
+          "category": "Physical and Environmental Security"
+        },
+        {
+          "control_id": "A.12",
+          "control_name": "Operations Security",
+          "category": "Operations Security"
+        },
+        {
+          "control_id": "A.13",
+          "control_name": "Communications Security",
+          "category": "Communications Security"
+        },
+        {
+          "control_id": "A.14",
+          "control_name": "System Acquisition, Development, and Maintenance",
+          "category": "System Acquisition, Development, and Maintenance"
+        },
+        {
+          "control_id": "A.15",
+          "control_name": "Supplier Relationships",
+          "category": "Supplier Relationships"
+        },
+        {
+          "control_id": "A.18.1",
+          "control_name": "Compliance with Legal and Contractual Requirements",
+          "category": "Compliance"
+        }
+      ]
+    },
+    "metadata": {
+      "agent_name": "Framework Analyzer Agent",
+      "timestamp": "2024-06-14T16:50:00Z"
+    }
+  },
+  "test_timestamp": "2026-01-05T21:42:18.622774",
+  "test_passed": true
+}

@@ -1,0 +1,384 @@
+{
+  "agent_name": "Compliance Review Manager",
+  "agent_id": "695c2f24457887dd859fb7f3",
+  "agent_purpose": "manager",
+  "description": "Orchestrates comprehensive security assessments by coordinating specialized analysis agents and aggregating findings into unified compliance reports with compliance scores and remediation roadmaps",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "compliance_score": "number",
+      "framework_name": "string",
+      "overall_assessment": "string",
+      "framework_coverage": {
+        "total_controls": "number",
+        "addressed_controls": "number",
+        "coverage_percentage": "number",
+        "control_categories": [
+          {
+            "category": "string",
+            "controls_count": "number",
+            "addressed": "number"
+          }
+        ]
+      },
+      "gaps": {
+        "total_gaps": "number",
+        "critical_gaps": "number",
+        "high_gaps": "number",
+        "medium_gaps": "number",
+        "low_gaps": "number",
+        "gap_summary": [
+          {
+            "gap_id": "string",
+            "severity": "string",
+            "description": "string",
+            "business_impact": "string"
+          }
+        ]
+      },
+      "remediation_plan": {
+        "total_remediations": "number",
+        "quick_wins": [
+          "string"
+        ],
+        "phases": [
+          {
+            "phase": "string",
+            "timeline": "string",
+            "actions": [
+              "string"
+            ]
+          }
+        ],
+        "estimated_total_effort": "number",
+        "budget_estimate": "string"
+      },
+      "executive_summary": "string",
+      "next_steps": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string",
+      "sub_agents_engaged": [
+        "string"
+      ]
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "compliance_score": 4,
+      "framework_name": "ISO27001",
+      "overall_assessment": "Your organization currently addresses core areas such as access control, encryption, incident response, security audits, and employee awareness, covering only 5 out of 114 ISO27001 controls (~4% coverage). Major deficiencies include the absence of defined security roles, asset inventory, operational procedures, physical security controls, and supplier oversight\u2014posing serious risks to compliance and operational resilience.",
+      "framework_coverage": {
+        "total_controls": 114,
+        "addressed_controls": 5,
+        "coverage_percentage": 4,
+        "control_categories": [
+          {
+            "category": "Access Control",
+            "controls_count": 14,
+            "addressed": 1
+          },
+          {
+            "category": "Cryptography",
+            "controls_count": 2,
+            "addressed": 1
+          },
+          {
+            "category": "Incident Management",
+            "controls_count": 7,
+            "addressed": 1
+          },
+          {
+            "category": "Compliance",
+            "controls_count": 8,
+            "addressed": 1
+          },
+          {
+            "category": "Human Resource Security",
+            "controls_count": 6,
+            "addressed": 1
+          },
+          {
+            "category": "Organization of Information Security",
+            "controls_count": 7,
+            "addressed": 0
+          },
+          {
+            "category": "Asset Management",
+            "controls_count": 10,
+            "addressed": 0
+          },
+          {
+            "category": "Physical and Environmental Security",
+            "controls_count": 15,
+            "addressed": 0
+          },
+          {
+            "category": "Supplier Relationships",
+            "controls_count": 5,
+            "addressed": 0
+          },
+          {
+            "category": "Operations Security",
+            "controls_count": 14,
+            "addressed": 0
+          }
+        ]
+      },
+      "gaps": {
+        "total_gaps": 5,
+        "critical_gaps": 1,
+        "high_gaps": 2,
+        "medium_gaps": 2,
+        "low_gaps": 0,
+        "gap_summary": [
+          {
+            "gap_id": "GAP-001",
+            "severity": "Critical",
+            "description": "Lack of formally assigned information security roles and responsibilities (A.6.1.1).",
+            "business_impact": "Absence of defined roles may lead to accountability failures, delayed incident response, and vulnerability to security breaches."
+          },
+          {
+            "gap_id": "GAP-002",
+            "severity": "High",
+            "description": "Missing inventory of assets (A.8.1.1).",
+            "business_impact": "Untracked assets increase the risk of data leakage and hinder incident response."
+          },
+          {
+            "gap_id": "GAP-003",
+            "severity": "High",
+            "description": "No defined physical security perimeter for information processing facilities (A.11.1.1).",
+            "business_impact": "Leads to risk of unauthorized access, theft, or compromise of systems."
+          },
+          {
+            "gap_id": "GAP-004",
+            "severity": "Medium",
+            "description": "Lack of formal information security policy for supplier relationships (A.15.1.1).",
+            "business_impact": "Third-party providers may introduce vulnerabilities or non-compliance."
+          },
+          {
+            "gap_id": "GAP-005",
+            "severity": "Medium",
+            "description": "No documented operational procedures for key systems (A.12.1.1).",
+            "business_impact": "Leads to inconsistent security practices and increased risk of error or outage."
+          }
+        ]
+      },
+      "remediation_plan": {
+        "total_remediations": 5,
+        "quick_wins": [
+          "Define and document information security roles and responsibilities (A.6.1.1)."
+        ],
+        "phases": [
+          {
+            "phase": "Phase 1 - Quick Wins",
+            "timeline": "<1 week",
+            "actions": [
+              "Define and document information security roles and responsibilities; communicate throughout the organization."
+            ]
+          },
+          {
+            "phase": "Phase 2 - Foundational Controls",
+            "timeline": "1-2 weeks",
+            "actions": [
+              "Create and maintain a comprehensive asset inventory including owners and classifications.",
+              "Develop and implement a supplier security policy.",
+              "Draft and deploy documented operational procedures for key IT and security operations."
+            ]
+          },
+          {
+            "phase": "Phase 3 - Physical Security Enhancement",
+            "timeline": "1-2 months",
+            "actions": [
+              "Design and implement physical security perimeter controls (e.g., access controls, barriers, signage)."
+            ]
+          }
+        ],
+        "estimated_total_effort": 192,
+        "budget_estimate": "$30,000\u2013$60,000"
+      },
+      "executive_summary": "The organization demonstrates foundational commitment to security but has significant compliance gaps with ISO27001, notably in governance, asset tracking, physical security, operations, and supplier oversight. Addressing the outlined prioritized remediation items will dramatically reduce compliance risk, help safeguard assets, and improve audit readiness.",
+      "next_steps": [
+        "Assign internal security leadership to drive gap closure.",
+        "Immediately document security roles and responsibilities and communicate these throughout the business.",
+        "Initiate comprehensive asset inventory.",
+        "Develop supplier security requirements and update related contracts.",
+        "Deploy operational procedures for critical IT management activities.",
+        "Engage facilities experts to assess and enhance physical perimeter security within 60 days.",
+        "Monitor progress via regular management review and prepare for ISO27001 re-assessment."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Compliance Review Manager",
+      "timestamp": "2024-06-25T15:32:45Z",
+      "sub_agents_engaged": [
+        "Framework Analyzer Agent",
+        "Gap Assessment Agent",
+        "Remediation Agent"
+      ]
+    }
+  },
+  "is_actual_tested": true,
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "compliance_score": 4,
+      "framework_name": "ISO27001",
+      "overall_assessment": "Your organization currently addresses core areas such as access control, encryption, incident response, security audits, and employee awareness, covering only 5 out of 114 ISO27001 controls (~4% coverage). Major deficiencies include the absence of defined security roles, asset inventory, operational procedures, physical security controls, and supplier oversight\u2014posing serious risks to compliance and operational resilience.",
+      "framework_coverage": {
+        "total_controls": 114,
+        "addressed_controls": 5,
+        "coverage_percentage": 4,
+        "control_categories": [
+          {
+            "category": "Access Control",
+            "controls_count": 14,
+            "addressed": 1
+          },
+          {
+            "category": "Cryptography",
+            "controls_count": 2,
+            "addressed": 1
+          },
+          {
+            "category": "Incident Management",
+            "controls_count": 7,
+            "addressed": 1
+          },
+          {
+            "category": "Compliance",
+            "controls_count": 8,
+            "addressed": 1
+          },
+          {
+            "category": "Human Resource Security",
+            "controls_count": 6,
+            "addressed": 1
+          },
+          {
+            "category": "Organization of Information Security",
+            "controls_count": 7,
+            "addressed": 0
+          },
+          {
+            "category": "Asset Management",
+            "controls_count": 10,
+            "addressed": 0
+          },
+          {
+            "category": "Physical and Environmental Security",
+            "controls_count": 15,
+            "addressed": 0
+          },
+          {
+            "category": "Supplier Relationships",
+            "controls_count": 5,
+            "addressed": 0
+          },
+          {
+            "category": "Operations Security",
+            "controls_count": 14,
+            "addressed": 0
+          }
+        ]
+      },
+      "gaps": {
+        "total_gaps": 5,
+        "critical_gaps": 1,
+        "high_gaps": 2,
+        "medium_gaps": 2,
+        "low_gaps": 0,
+        "gap_summary": [
+          {
+            "gap_id": "GAP-001",
+            "severity": "Critical",
+            "description": "Lack of formally assigned information security roles and responsibilities (A.6.1.1).",
+            "business_impact": "Absence of defined roles may lead to accountability failures, delayed incident response, and vulnerability to security breaches."
+          },
+          {
+            "gap_id": "GAP-002",
+            "severity": "High",
+            "description": "Missing inventory of assets (A.8.1.1).",
+            "business_impact": "Untracked assets increase the risk of data leakage and hinder incident response."
+          },
+          {
+            "gap_id": "GAP-003",
+            "severity": "High",
+            "description": "No defined physical security perimeter for information processing facilities (A.11.1.1).",
+            "business_impact": "Leads to risk of unauthorized access, theft, or compromise of systems."
+          },
+          {
+            "gap_id": "GAP-004",
+            "severity": "Medium",
+            "description": "Lack of formal information security policy for supplier relationships (A.15.1.1).",
+            "business_impact": "Third-party providers may introduce vulnerabilities or non-compliance."
+          },
+          {
+            "gap_id": "GAP-005",
+            "severity": "Medium",
+            "description": "No documented operational procedures for key systems (A.12.1.1).",
+            "business_impact": "Leads to inconsistent security practices and increased risk of error or outage."
+          }
+        ]
+      },
+      "remediation_plan": {
+        "total_remediations": 5,
+        "quick_wins": [
+          "Define and document information security roles and responsibilities (A.6.1.1)."
+        ],
+        "phases": [
+          {
+            "phase": "Phase 1 - Quick Wins",
+            "timeline": "<1 week",
+            "actions": [
+              "Define and document information security roles and responsibilities; communicate throughout the organization."
+            ]
+          },
+          {
+            "phase": "Phase 2 - Foundational Controls",
+            "timeline": "1-2 weeks",
+            "actions": [
+              "Create and maintain a comprehensive asset inventory including owners and classifications.",
+              "Develop and implement a supplier security policy.",
+              "Draft and deploy documented operational procedures for key IT and security operations."
+            ]
+          },
+          {
+            "phase": "Phase 3 - Physical Security Enhancement",
+            "timeline": "1-2 months",
+            "actions": [
+              "Design and implement physical security perimeter controls (e.g., access controls, barriers, signage)."
+            ]
+          }
+        ],
+        "estimated_total_effort": 192,
+        "budget_estimate": "$30,000\u2013$60,000"
+      },
+      "executive_summary": "The organization demonstrates foundational commitment to security but has significant compliance gaps with ISO27001, notably in governance, asset tracking, physical security, operations, and supplier oversight. Addressing the outlined prioritized remediation items will dramatically reduce compliance risk, help safeguard assets, and improve audit readiness.",
+      "next_steps": [
+        "Assign internal security leadership to drive gap closure.",
+        "Immediately document security roles and responsibilities and communicate these throughout the business.",
+        "Initiate comprehensive asset inventory.",
+        "Develop supplier security requirements and update related contracts.",
+        "Deploy operational procedures for critical IT management activities.",
+        "Engage facilities experts to assess and enhance physical perimeter security within 60 days.",
+        "Monitor progress via regular management review and prepare for ISO27001 re-assessment."
+      ]
+    },
+    "metadata": {
+      "agent_name": "Compliance Review Manager",
+      "timestamp": "2024-06-25T15:32:45Z",
+      "sub_agents_engaged": [
+        "Framework Analyzer Agent",
+        "Gap Assessment Agent",
+        "Remediation Agent"
+      ]
+    }
+  },
+  "test_timestamp": "2026-01-05T21:44:31.179985",
+  "test_passed": true
+}

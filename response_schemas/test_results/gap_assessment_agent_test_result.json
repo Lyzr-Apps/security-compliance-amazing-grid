@@ -1,0 +1,97 @@
+{
+  "agent_name": "Gap Assessment Agent",
+  "agent_id": "695c2f126363be71980eed55",
+  "test_message": "Based on the framework mapping showing 45 out of 114 ISO27001 controls addressed, identify specific gaps and assign risk levels. Key missing areas: disaster recovery procedures, formal change management, vendor risk assessments.",
+  "expected_purpose": "analyzer",
+  "timestamp": "2026-01-05T21:42:28.589040",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "gaps_list": [
+        {
+          "gap_id": "G1",
+          "control_id": "A.17.1.2",
+          "description": "Lack of documented and tested disaster recovery procedures.",
+          "severity": "Critical",
+          "business_impact": "Inability to recover and resume business operations following a major incident or disaster, leading to extended downtime, data loss, and potential legal liabilities.",
+          "affected_systems": [
+            "Core infrastructure",
+            "Production servers",
+            "Critical business applications"
+          ]
+        },
+        {
+          "gap_id": "G2",
+          "control_id": "A.14.2.2",
+          "description": "No formal change management process for IT systems or business operational procedures.",
+          "severity": "High",
+          "business_impact": "Uncontrolled and undocumented changes can lead to service disruptions, configuration errors, increased downtime, and reduce auditability, increasing operational risk.",
+          "affected_systems": [
+            "All IT systems",
+            "Business processes",
+            "Application environments"
+          ]
+        },
+        {
+          "gap_id": "G3",
+          "control_id": "A.15.1.1",
+          "description": "Absence of a formalized vendor risk assessment process.",
+          "severity": "High",
+          "business_impact": "Risks from third-party providers are not identified or managed, exposing the organization to data breaches, regulatory penalties, and supply chain disruptions.",
+          "affected_systems": [
+            "Vendor management",
+            "Third-party provided services",
+            "Data shared with third parties"
+          ]
+        }
+      ],
+      "risk_heatmap": {
+        "category_name": "ISO27001",
+        "critical_count": 1,
+        "high_count": 2,
+        "medium_count": 0,
+        "low_count": 0
+      },
+      "impact_assessment": {
+        "high_risk_impact": "Potential for major business interruption, data loss, or regulatory action; significant risk of business and reputational damage due to unmitigated incidents and uncontrolled changes.",
+        "financial_impact": "High\u2014costs from downtime, recovery, loss of business, regulatory fines, contractual penalties with customers and vendors.",
+        "operational_impact": "High\u2014prolonged outages, inability to resume operations quickly, unplanned downtime from errors or outages due to untracked changes.",
+        "compliance_risk": "High\u2014major non-conformance with ISO27001 requirements, putting certification at risk and inviting regulatory scrutiny."
+      },
+      "critical_gaps_count": 1,
+      "control_dependencies": [
+        {
+          "control_id": "A.17.1.2",
+          "depends_on": [
+            "A.17.1.1",
+            "A.17.2.1"
+          ],
+          "priority": 1
+        },
+        {
+          "control_id": "A.14.2.2",
+          "depends_on": [
+            "A.14.2.1",
+            "A.12.1.2"
+          ],
+          "priority": 2
+        },
+        {
+          "control_id": "A.15.1.1",
+          "depends_on": [
+            "A.15.1.2",
+            "A.15.2.1"
+          ],
+          "priority": 2
+        }
+      ]
+    },
+    "metadata": {
+      "agent_name": "Gap Assessment Agent",
+      "timestamp": "2024-06-12T17:24:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"gaps_list\": [\n      {\n        \"gap_id\": \"G1\",\n        \"control_id\": \"A.17.1.2\",\n        \"description\": \"Lack of documented and tested disaster recovery procedures.\",\n        \"severity\": \"Critical\",\n        \"business_impact\": \"Inability to recover and resume business operations following a major incident or disaster, leading to extended downtime, data loss, and potential legal liabilities.\",\n        \"affected_systems\": [\"Core infrastructure\", \"Production servers\", \"Critical business applications\"]\n      },\n      {\n        \"gap_id\": \"G2\",\n        \"control_id\": \"A.14.2.2\",\n        \"description\": \"No formal change management process for IT systems or business operational procedures.\",\n        \"severity\": \"High\",\n        \"business_impact\": \"Uncontrolled and undocumented changes can lead to service disruptions, configuration errors, increased downtime, and reduce auditability, increasing operational risk.\",\n        \"affected_systems\": [\"All IT systems\", \"Business processes\", \"Application environments\"]\n      },\n      {\n        \"gap_id\": \"G3\",\n        \"control_id\": \"A.15.1.1\",\n        \"description\": \"Absence of a formalized vendor risk assessment process.\",\n        \"severity\": \"High\",\n        \"business_impact\": \"Risks from third-party providers are not identified or managed, exposing the organization to data breaches, regulatory penalties, and supply chain disruptions.\",\n        \"affected_systems\": [\"Vendor management\", \"Third-party provided services\", \"Data shared with third parties\"]\n      }\n    ],\n    \"risk_heatmap\": {\n      \"category_name\": \"ISO27001\",\n      \"critical_count\": 1,\n      \"high_count\": 2,\n      \"medium_count\": 0,\n      \"low_count\": 0\n    },\n    \"impact_assessment\": {\n      \"high_risk_impact\": \"Potential for major business interruption, data loss, or regulatory action; significant risk of business and reputational damage due to unmitigated incidents and uncontrolled changes.\",\n      \"financial_impact\": \"High\u2014costs from downtime, recovery, loss of business, regulatory fines, contractual penalties with customers and vendors.\",\n      \"operational_impact\": \"High\u2014prolonged outages, inability to resume operations quickly, unplanned downtime from errors or outages due to untracked changes.\",\n      \"compliance_risk\": \"High\u2014major non-conformance with ISO27001 requirements, putting certification at risk and inviting regulatory scrutiny.\"\n    },\n    \"critical_gaps_count\": 1,\n    \"control_dependencies\": [\n      {\n        \"control_id\": \"A.17.1.2\",\n        \"depends_on\": [\"A.17.1.1\", \"A.17.2.1\"],\n        \"priority\": 1\n      },\n      {\n        \"control_id\": \"A.14.2.2\",\n        \"depends_on\": [\"A.14.2.1\", \"A.12.1.2\"],\n        \"priority\": 2\n      },\n      {\n        \"control_id\": \"A.15.1.1\",\n        \"depends_on\": [\"A.15.1.2\", \"A.15.2.1\"],\n        \"priority\": 2\n      }\n    ]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Gap Assessment Agent\",\n    \"timestamp\": \"2024-06-12T17:24:00Z\"\n  }\n}"
+}

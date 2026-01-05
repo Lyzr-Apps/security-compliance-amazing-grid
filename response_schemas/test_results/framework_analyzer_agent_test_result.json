@@ -1,0 +1,182 @@
+{
+  "agent_name": "Framework Analyzer Agent",
+  "agent_id": "695c2f0c457887dd859fb7f1",
+  "test_message": "Analyze our security documentation against ISO27001 framework. We have policies on access control, encryption standards, incident response procedures, and regular security audits.",
+  "expected_purpose": "analyzer",
+  "timestamp": "2026-01-05T21:42:18.621207",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "framework_name": "ISO27001",
+      "total_controls": 93,
+      "addressed_controls": [
+        {
+          "control_id": "A.9",
+          "control_name": "Access Control",
+          "evidence": "Access control policy documentation"
+        },
+        {
+          "control_id": "A.10",
+          "control_name": "Cryptography",
+          "evidence": "Encryption standards policy"
+        },
+        {
+          "control_id": "A.16",
+          "control_name": "Information Security Incident Management",
+          "evidence": "Incident response procedures documentation"
+        },
+        {
+          "control_id": "A.18.2.1",
+          "control_name": "Independent Review of Information Security",
+          "evidence": "Regular security audit records"
+        }
+      ],
+      "coverage_percentage": 4.3,
+      "control_mapping": [
+        {
+          "category": "Access Control",
+          "framework_requirement": "A.9 - Access control policy and procedures are established, documented, and reviewed based on business and information security requirements.",
+          "documentation_evidence": "Access control policy documentation",
+          "status": "addressed"
+        },
+        {
+          "category": "Cryptography",
+          "framework_requirement": "A.10 - A policy on the use of cryptographic controls for protection of information is established and documented.",
+          "documentation_evidence": "Encryption standards policy",
+          "status": "addressed"
+        },
+        {
+          "category": "Incident Management",
+          "framework_requirement": "A.16 - Management of information security incidents and improvements are established and documented.",
+          "documentation_evidence": "Incident response procedures documentation",
+          "status": "addressed"
+        },
+        {
+          "category": "Compliance",
+          "framework_requirement": "A.18.2.1 - Independent reviews of information security are performed at planned intervals.",
+          "documentation_evidence": "Regular security audit records",
+          "status": "addressed"
+        },
+        {
+          "category": "Information Security Policies",
+          "framework_requirement": "A.5 - Management direction for information security via policies.",
+          "documentation_evidence": "",
+          "status": "missing"
+        },
+        {
+          "category": "Organization of Information Security",
+          "framework_requirement": "A.6 - Internal organization for information security roles and responsibilities.",
+          "documentation_evidence": "",
+          "status": "missing"
+        },
+        {
+          "category": "Human Resource Security",
+          "framework_requirement": "A.7 - HR practices for information security before, during, and after employment.",
+          "documentation_evidence": "",
+          "status": "missing"
+        },
+        {
+          "category": "Asset Management",
+          "framework_requirement": "A.8 - Responsibility for assets and acceptable use.",
+          "documentation_evidence": "",
+          "status": "missing"
+        },
+        {
+          "category": "Physical and Environmental Security",
+          "framework_requirement": "A.11 - Secure areas and equipment security.",
+          "documentation_evidence": "",
+          "status": "missing"
+        },
+        {
+          "category": "Operations Security",
+          "framework_requirement": "A.12 - Correct and secure operations of IT assets.",
+          "documentation_evidence": "",
+          "status": "missing"
+        },
+        {
+          "category": "Communications Security",
+          "framework_requirement": "A.13 - Security of network services and transfers.",
+          "documentation_evidence": "",
+          "status": "missing"
+        },
+        {
+          "category": "System Acquisition, Development, and Maintenance",
+          "framework_requirement": "A.14 - Consideration of information security in new systems.",
+          "documentation_evidence": "",
+          "status": "missing"
+        },
+        {
+          "category": "Supplier Relationships",
+          "framework_requirement": "A.15 - Supplier and third-party service security controls.",
+          "documentation_evidence": "",
+          "status": "missing"
+        },
+        {
+          "category": "Compliance",
+          "framework_requirement": "A.18.1 - Identification of applicable legislation and contractual requirements.",
+          "documentation_evidence": "",
+          "status": "missing"
+        }
+      ],
+      "missing_controls": [
+        {
+          "control_id": "A.5",
+          "control_name": "Information Security Policies",
+          "category": "Information Security Policies"
+        },
+        {
+          "control_id": "A.6",
+          "control_name": "Organization of Information Security",
+          "category": "Organization of Information Security"
+        },
+        {
+          "control_id": "A.7",
+          "control_name": "Human Resource Security",
+          "category": "Human Resource Security"
+        },
+        {
+          "control_id": "A.8",
+          "control_name": "Asset Management",
+          "category": "Asset Management"
+        },
+        {
+          "control_id": "A.11",
+          "control_name": "Physical and Environmental Security",
+          "category": "Physical and Environmental Security"
+        },
+        {
+          "control_id": "A.12",
+          "control_name": "Operations Security",
+          "category": "Operations Security"
+        },
+        {
+          "control_id": "A.13",
+          "control_name": "Communications Security",
+          "category": "Communications Security"
+        },
+        {
+          "control_id": "A.14",
+          "control_name": "System Acquisition, Development, and Maintenance",
+          "category": "System Acquisition, Development, and Maintenance"
+        },
+        {
+          "control_id": "A.15",
+          "control_name": "Supplier Relationships",
+          "category": "Supplier Relationships"
+        },
+        {
+          "control_id": "A.18.1",
+          "control_name": "Compliance with Legal and Contractual Requirements",
+          "category": "Compliance"
+        }
+      ]
+    },
+    "metadata": {
+      "agent_name": "Framework Analyzer Agent",
+      "timestamp": "2024-06-14T16:50:00Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"framework_name\": \"ISO27001\",\n    \"total_controls\": 93,\n    \"addressed_controls\": [\n      {\n        \"control_id\": \"A.9\",\n        \"control_name\": \"Access Control\",\n        \"evidence\": \"Access control policy documentation\"\n      },\n      {\n        \"control_id\": \"A.10\",\n        \"control_name\": \"Cryptography\",\n        \"evidence\": \"Encryption standards policy\"\n      },\n      {\n        \"control_id\": \"A.16\",\n        \"control_name\": \"Information Security Incident Management\",\n        \"evidence\": \"Incident response procedures documentation\"\n      },\n      {\n        \"control_id\": \"A.18.2.1\",\n        \"control_name\": \"Independent Review of Information Security\",\n        \"evidence\": \"Regular security audit records\"\n      }\n    ],\n    \"coverage_percentage\": 4.3,\n    \"control_mapping\": [\n      {\n        \"category\": \"Access Control\",\n        \"framework_requirement\": \"A.9 - Access control policy and procedures are established, documented, and reviewed based on business and information security requirements.\",\n        \"documentation_evidence\": \"Access control policy documentation\",\n        \"status\": \"addressed\"\n      },\n      {\n        \"category\": \"Cryptography\",\n        \"framework_requirement\": \"A.10 - A policy on the use of cryptographic controls for protection of information is established and documented.\",\n        \"documentation_evidence\": \"Encryption standards policy\",\n        \"status\": \"addressed\"\n      },\n      {\n        \"category\": \"Incident Management\",\n        \"framework_requirement\": \"A.16 - Management of information security incidents and improvements are established and documented.\",\n        \"documentation_evidence\": \"Incident response procedures documentation\",\n        \"status\": \"addressed\"\n      },\n      {\n        \"category\": \"Compliance\",\n        \"framework_requirement\": \"A.18.2.1 - Independent reviews of information security are performed at planned intervals.\",\n        \"documentation_evidence\": \"Regular security audit records\",\n        \"status\": \"addressed\"\n      },\n      {\n        \"category\": \"Information Security Policies\",\n        \"framework_requirement\": \"A.5 - Management direction for information security via policies.\",\n        \"documentation_evidence\": \"\",\n        \"status\": \"missing\"\n      },\n      {\n        \"category\": \"Organization of Information Security\",\n        \"framework_requirement\": \"A.6 - Internal organization for information security roles and responsibilities.\",\n        \"documentation_evidence\": \"\",\n        \"status\": \"missing\"\n      },\n      {\n        \"category\": \"Human Resource Security\",\n        \"framework_requirement\": \"A.7 - HR practices for information security before, during, and after employment.\",\n        \"documentation_evidence\": \"\",\n        \"status\": \"missing\"\n      },\n      {\n        \"category\": \"Asset Management\",\n        \"framework_requirement\": \"A.8 - Responsibility for assets and acceptable use.\",\n        \"documentation_evidence\": \"\",\n        \"status\": \"missing\"\n      },\n      {\n        \"category\": \"Physical and Environmental Security\",\n        \"framework_requirement\": \"A.11 - Secure areas and equipment security.\",\n        \"documentation_evidence\": \"\",\n        \"status\": \"missing\"\n      },\n      {\n        \"category\": \"Operations Security\",\n        \"framework_requirement\": \"A.12 - Correct and secure operations of IT assets.\",\n        \"documentation_evidence\": \"\",\n        \"status\": \"missing\"\n      },\n      {\n        \"category\": \"Communications Security\",\n        \"framework_requirement\": \"A.13 - Security of network services and transfers.\",\n        \"documentation_evidence\": \"\",\n        \"status\": \"missing\"\n      },\n      {\n        \"category\": \"System Acquisition, Development, and Maintenance\",\n        \"framework_requirement\": \"A.14 - Consideration of information security in new systems.\",\n        \"documentation_evidence\": \"\",\n        \"status\": \"missing\"\n      },\n      {\n        \"category\": \"Supplier Relationships\",\n        \"framework_requirement\": \"A.15 - Supplier and third-party service security controls.\",\n        \"documentation_evidence\": \"\",\n        \"status\": \"missing\"\n      },\n      {\n        \"category\": \"Compliance\",\n        \"framework_requirement\": \"A.18.1 - Identification of applicable legislation and contractual requirements.\",\n        \"documentation_evidence\": \"\",\n        \"status\": \"missing\"\n      }\n    ],\n    \"missing_controls\": [\n      {\n        \"control_id\": \"A.5\",\n        \"control_name\": \"Information Security Policies\",\n        \"category\": \"Information Security Policies\"\n      },\n      {\n        \"control_id\": \"A.6\",\n        \"control_name\": \"Organization of Information Security\",\n        \"category\": \"Organization of Information Security\"\n      },\n      {\n        \"control_id\": \"A.7\",\n        \"control_name\": \"Human Resource Security\",\n        \"category\": \"Human Resource Security\"\n      },\n      {\n        \"control_id\": \"A.8\",\n        \"control_name\": \"Asset Management\",\n        \"category\": \"Asset Management\"\n      },\n      {\n        \"control_id\": \"A.11\",\n        \"control_name\": \"Physical and Environmental Security\",\n        \"category\": \"Physical and Environmental Security\"\n      },\n      {\n        \"control_id\": \"A.12\",\n        \"control_name\": \"Operations Security\",\n        \"category\": \"Operations Security\"\n      },\n      {\n        \"control_id\": \"A.13\",\n        \"control_name\": \"Communications Security\",\n        \"category\": \"Communications Security\"\n      },\n      {\n        \"control_id\": \"A.14\",\n        \"control_name\": \"System Acquisition, Development, and Maintenance\",\n        \"category\": \"System Acquisition, Development, and Maintenance\"\n      },\n      {\n        \"control_id\": \"A.15\",\n        \"control_name\": \"Supplier Relationships\",\n        \"category\": \"Supplier Relationships\"\n      },\n      {\n        \"control_id\": \"A.18.1\",\n        \"control_name\": \"Compliance with Legal and Contractual Requirements\",\n        \"category\": \"Compliance\"\n      }\n    ]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Framework Analyzer Agent\",\n    \"timestamp\": \"2024-06-14T16:50:00Z\"\n  }\n}"
+}
